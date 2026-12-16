@@ -1,0 +1,21 @@
+test_noise.py
+  s_9f61449e9f904a::t_eb1270f28290f3 1-25
+test_filters.py
+  s_9f61449e9f904a::t_3470ced79735c9 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1ddd9489fd950a6a31e1a182b60e5447c8a03b7",
+  "prompts": {},
+  "sessions": {
+    "s_9f61449e9f904a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7f838ab6ffekjgmgbwCNan9CS",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Adham Samir <adhamsamir.work@gmail.com>"
+    }
+  }
+}
