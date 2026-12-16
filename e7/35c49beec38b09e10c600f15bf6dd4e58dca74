@@ -1,0 +1,19 @@
+test_psnr.py
+  s_9f61449e9f904a::t_61990496ea4dad 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e735c49beec38b09e10c600f15bf6dd4e58dca74",
+  "prompts": {},
+  "sessions": {
+    "s_9f61449e9f904a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7f838ab6ffekjgmgbwCNan9CS",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Adham Samir <adhamsamir.work@gmail.com>"
+    }
+  }
+}
