@@ -1,0 +1,19 @@
+README.md
+  s_9f61449e9f904a::t_a832ccdd6b2e4e 81-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c8e0cde5e348a38a30242818beadc8bce4e332d",
+  "prompts": {},
+  "sessions": {
+    "s_9f61449e9f904a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7f838ab6ffekjgmgbwCNan9CS",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Adham Samir <adhamsamir.work@gmail.com>"
+    }
+  }
+}
