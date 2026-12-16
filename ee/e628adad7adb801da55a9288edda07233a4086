@@ -1,0 +1,21 @@
+metrics.py
+  s_9f61449e9f904a::t_e4753783e72319 5-6
+test_psnr.py
+  s_9f61449e9f904a::t_da75a83415f212 2,16-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eee628adad7adb801da55a9288edda07233a4086",
+  "prompts": {},
+  "sessions": {
+    "s_9f61449e9f904a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7f838ab6ffekjgmgbwCNan9CS",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Adham Samir <adhamsamir.work@gmail.com>"
+    }
+  }
+}
